@@ -5,7 +5,7 @@ const { AiagentPage } = require("../page/AiagentPage");
 
 
 test(
-    "Create AI Agent",
+    "Create AI Agent to check it working",
     async ({ page }) => {
 
         const aiAgentsPage =
